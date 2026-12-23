@@ -1,5 +1,98 @@
 
-/* Common page styling */
+/* Main application layout */
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background-color: #172554;
+  color: white;
+  padding: 25px 18px;
+  flex-shrink: 0;
+}
+
+.logo {
+  font-size: 24px;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar nav a {
+  color: #cbd5e1;
+  padding: 13px 15px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.sidebar nav a:hover {
+  background-color: #1e40af;
+  color: white;
+}
+
+.sidebar nav a.active {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Main section */
+
+.main-section {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Navbar */
+
+.navbar {
+  height: 75px;
+  background-color: white;
+  padding: 0 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.navbar h3 {
+  font-size: 21px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #64748b;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* Page content */
+
+.page-content {
+  padding: 35px;
+}
 
 .page-container {
   padding: 35px;
@@ -15,9 +108,95 @@
   line-height: 1.6;
 }
 
-/* Active navigation link */
+/* Dashboard welcome section */
 
-.sidebar nav a.active {
-  background-color: #2563eb;
-  color: white;
+.dashboard-content {
+  width: 100%;
+}
+
+.welcome-section {
+  margin-bottom: 30px;
+}
+
+.welcome-section h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.welcome-section p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* Dashboard cards */
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .navbar {
+    padding: 0 18px;
+  }
+
+  .page-content {
+    padding: 20px;
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Dashboard card styling */
+
+.dashboard-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card h3 {
+  font-size: 17px;
+  color: #64748b;
+  margin-bottom: 15px;
+}
+
+.dashboard-card h1 {
+  font-size: 32px;
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+.dashboard-card p {
+  font-size: 14px;
+  color: #94a3b8;
 }
