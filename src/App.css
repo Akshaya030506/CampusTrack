@@ -1,157 +1,23 @@
 
-.app-container {
-  display: flex;
-  min-height: 100vh;
-}
+/* Common page styling */
 
-/* Sidebar */
-
-.sidebar {
-  width: 240px;
-  background-color: #172554;
-  color: white;
-  padding: 25px 18px;
-}
-
-.logo {
-  font-size: 23px;
-  margin-bottom: 40px;
-  color: #ffffff;
-}
-
-.sidebar nav {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.sidebar nav a {
-  color: #cbd5e1;
-  padding: 13px;
-  border-radius: 8px;
-}
-
-.sidebar nav a:hover,
-.sidebar nav a.active {
-  background-color: #2563eb;
-  color: white;
-}
-
-/* Main section */
-
-.main-section {
-  flex: 1;
-  min-width: 0;
-}
-
-/* Navbar */
-
-.navbar {
-  height: 75px;
-  background-color: white;
-  padding: 0 30px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-}
-
-.profile {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-}
-
-.avatar {
-  width: 38px;
-  height: 38px;
-  background-color: #2563eb;
-  color: white;
-  border-radius: 50%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-weight: bold;
-}
-
-/* Dashboard */
-
-.dashboard-content {
+.page-container {
   padding: 35px;
 }
 
-.welcome-section {
-  margin-bottom: 30px;
-}
-
-.welcome-section h1 {
+.page-container h1 {
   font-size: 28px;
   margin-bottom: 12px;
 }
 
-.welcome-section p {
+.page-container p {
   color: #64748b;
   line-height: 1.6;
 }
 
-/* Dashboard cards */
+/* Active navigation link */
 
-.cards-container {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
-}
-
-.dashboard-card {
-  background-color: white;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
-  border-left: 4px solid #2563eb;
-}
-
-.dashboard-card h3 {
-  color: #64748b;
-  font-size: 16px;
-  margin-bottom: 15px;
-}
-
-.dashboard-card h1 {
-  font-size: 30px;
-  margin-bottom: 8px;
-  color: #1e40af;
-}
-
-.dashboard-card p {
-  color: #94a3b8;
-  font-size: 14px;
-}
-
-/* Responsive design */
-
-@media (max-width: 700px) {
-  .sidebar {
-    width: 170px;
-    padding: 18px 10px;
-  }
-
-  .logo {
-    font-size: 18px;
-  }
-
-  .cards-container {
-    grid-template-columns: 1fr;
-  }
-
-  .dashboard-content {
-    padding: 20px;
-  }
-
-  .navbar {
-    padding: 0 15px;
-  }
-
-  .profile span {
-    display: none;
-  }
+.sidebar nav a.active {
+  background-color: #2563eb;
+  color: white;
 }

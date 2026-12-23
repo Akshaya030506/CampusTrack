@@ -1,16 +1,34 @@
 
+import { NavLink } from "react-router-dom";
+
 function Sidebar() {
   return (
     <aside className="sidebar">
+
       <h2 className="logo">CampusTrack</h2>
 
       <nav>
-        <a href="#" className="active">Dashboard</a>
-        <a href="#">Tasks</a>
-        <a href="#">DSA Tracker</a>
-        <a href="#">Study Tracker</a>
-        <a href="#">Placement Tracker</a>
+        <NavLink to="/" end>
+          Dashboard
+        </NavLink>
+
+        <NavLink to="/tasks">
+          Tasks
+        </NavLink>
+
+        <NavLink to="/dsa">
+          DSA Tracker
+        </NavLink>
+
+        <NavLink to="/study">
+          Study Tracker
+        </NavLink>
+
+        <NavLink to="/placements">
+          Placement Tracker
+        </NavLink>
       </nav>
+
     </aside>
   );
 }
