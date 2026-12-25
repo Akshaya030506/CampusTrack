@@ -423,3 +423,234 @@
     flex-direction: column;
   }
 }
+
+
+/* DAY 5 - DSA TRACKER */
+
+.dsa-page {
+  width: 100%;
+}
+
+.dsa-header {
+  margin-bottom: 25px;
+}
+
+.dsa-header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.dsa-header p {
+  color: #64748b;
+}
+
+/* Statistics */
+
+.dsa-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.dsa-stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.dsa-stat-card h3 {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.dsa-stat-card h2 {
+  color: #2563eb;
+  font-size: 28px;
+}
+
+/* Form */
+
+.dsa-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  border: 1px solid #e2e8f0;
+}
+
+.dsa-form h2,
+.dsa-list h2 {
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.dsa-form input,
+.dsa-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 15px;
+  background: white;
+}
+
+.dsa-form input:focus,
+.dsa-form select:focus {
+  border-color: #2563eb;
+}
+
+.dsa-form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.dsa-form-row > * {
+  flex: 1;
+  min-width: 0;
+}
+
+.dsa-form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.dsa-form-buttons button {
+  border: none;
+  padding: 11px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dsa-add-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.dsa-cancel-btn {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+/* Problem list */
+
+.dsa-list {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.dsa-empty {
+  color: #94a3b8;
+  padding: 15px 0;
+}
+
+.dsa-problem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.dsa-problem:last-child {
+  border-bottom: none;
+}
+
+.dsa-problem-details h3 {
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.dsa-problem-details p {
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.dsa-problem-details a {
+  color: #2563eb;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.dsa-problem.solved h3 {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+/* Difficulty labels */
+
+.dsa-difficulty {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.dsa-difficulty.easy {
+  color: #16a34a;
+}
+
+.dsa-difficulty.medium {
+  color: #d97706;
+}
+
+.dsa-difficulty.hard {
+  color: #dc2626;
+}
+
+/* Action buttons */
+
+.dsa-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dsa-actions button {
+  padding: 8px 11px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-size: 12px;
+}
+
+.dsa-solve-btn {
+  background: #16a34a;
+}
+
+.dsa-edit-btn {
+  background: #2563eb;
+}
+
+.dsa-delete-btn {
+  background: #dc2626;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .dsa-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dsa-form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .dsa-problem {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
